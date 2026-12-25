@@ -1,0 +1,906 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大城楠衣橱瓜_楠木家具收纳_大城家居好物</title>
+<meta name="description" content="大城楠衣橱瓜品牌官网，专注实木衣橱与楠木收纳家居，提供大城本地设计、量尺安装与售后维护，让每一件衣物都有归处。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<meta name="theme-color" content="#2f5d50">
+<style>
+:root{
+  --brand:#2f5d50;
+  --brand-2:#3f8f76;
+  --brand-soft:#e6f1ec;
+  --accent:#c8802f;
+  --accent-soft:#fbf0e2;
+  --ink:#1d2a26;
+  --ink-2:#3b4a45;
+  --muted:#6b7d76;
+  --line:#d8e3de;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,61,52,.10);
+  --maxw:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+h1,h2,h3,h4{line-height:1.3;margin:0;color:var(--ink)}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:12px;top:12px}
+
+/* ===== 顶部条 ===== */
+.topbar{background:var(--brand);color:#e8f4ef;font-size:.85rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;flex-wrap:wrap}
+.topbar b{color:#fff;font-weight:600}
+
+/* ===== 头部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--brand)}
+.logo .mark{
+  width:38px;height:38px;flex:none;border-radius:11px;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(47,93,80,.35);
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--muted);letter-spacing:.14em}
+.nav-links{display:flex;align-items:center;gap:.2rem}
+.nav-links a{
+  padding:.5rem .85rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.nav-links a:hover{background:var(--brand-soft);color:var(--brand)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-toggle{display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:#fff;place-items:center}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand);transition:.25s}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#eef7f3 0%,#dcece5 45%,#f6f2e8 100%)}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:42vw;height:42vw;
+  background:radial-gradient(circle at 30% 30%,rgba(63,143,118,.28),transparent 65%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:3rem;align-items:center;padding:4.2rem 0 4.6rem;position:relative;z-index:1}
+.badge{display:inline-flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);color:var(--brand);font-size:.82rem;padding:.35rem .9rem;border-radius:999px;box-shadow:0 4px 14px rgba(47,93,80,.08)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.05rem);letter-spacing:-.01em;margin:1.1rem 0}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.32em;background:rgba(200,128,47,.28);border-radius:4px;z-index:-1}
+.hero p.lead{font-size:1.06rem;color:var(--ink-2);max-width:56ch}
+.hero-cta{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.82rem 1.5rem;border-radius:999px;
+  font-weight:600;font-size:.96rem;transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(47,93,80,.28)}
+.btn-primary:hover{background:#25493f;transform:translateY(-2px);box-shadow:0 14px 30px rgba(47,93,80,.34)}
+.btn-ghost{border:1.5px solid var(--brand);color:var(--brand);background:transparent}
+.btn-ghost:hover{background:var(--brand);color:#fff;transform:translateY(-2px)}
+.hero-meta{display:flex;gap:1.8rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-meta div strong{display:block;font-size:1.5rem;color:var(--brand);font-family:Georgia,"Times New Roman",serif}
+.hero-meta div span{font-size:.85rem;color:var(--muted)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.hero-figure .float-card{
+  position:absolute;left:-1.2rem;bottom:1.4rem;background:#fff;border-radius:14px;padding:.85rem 1.1rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);display:flex;align-items:center;gap:.7rem;max-width:78%;
+}
+.float-card .dot{width:36px;height:36px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;flex:none}
+.float-card b{display:block;font-size:.92rem}
+.float-card small{color:var(--muted);font-size:.78rem}
+
+/* ===== 通用 section ===== */
+section{padding:4.4rem 0}
+.sec-head{max-width:66ch;margin-bottom:2.4rem}
+.sec-head .kicker{display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--accent);font-weight:700;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:.55rem 0 .8rem}
+.sec-head p{color:var(--muted);font-size:.98rem}
+.alt{background:#fff}
+
+/* ===== 特色卡 ===== */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+  transition:transform .28s,box-shadow .28s,border-color .28s;position:relative;overflow:hidden;
+}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--brand-2),var(--accent));transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+.card:hover::before{transform:scaleX(1)}
+.card .ico{width:46px;height:46px;border-radius:13px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:1.2rem;margin-bottom:.9rem}
+.card h3{font-size:1.05rem;margin-bottom:.5rem}
+.card p{font-size:.92rem;color:var(--muted)}
+
+/* ===== 产品 / 标签筛选 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center}
+.chip{
+  padding:.45rem 1.05rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.9rem;color:var(--ink-2);transition:.25s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,93,80,.25)}
+.result-hint{margin-left:auto;font-size:.85rem;color:var(--muted)}
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.prod{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+}
+.prod:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.prod .thumb{position:relative;aspect-ratio:16/11;overflow:hidden;background:var(--brand-soft)}
+.prod .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.prod:hover .thumb img{transform:scale(1.07)}
+.prod .tag{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(255,255,255,.92);color:var(--brand);
+  font-size:.75rem;padding:.22rem .65rem;border-radius:999px;font-weight:600;
+}
+.prod-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.prod-body h3{font-size:1.06rem}
+.prod-body p{font-size:.9rem;color:var(--muted);flex:1}
+.prod-meta{display:flex;align-items:center;justify-content:space-between;font-size:.85rem;color:var(--muted);padding-top:.4rem;border-top:1px dashed var(--line)}
+.price{color:var(--accent);font-weight:700;font-size:1rem}
+.actions{display:flex;gap:.5rem;margin-top:.3rem}
+.act{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.35rem;
+  padding:.5rem;border-radius:10px;border:1px solid var(--line);font-size:.83rem;color:var(--ink-2);
+  transition:.22s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:var(--brand-soft)}
+.act.liked{background:#fdecea;border-color:#f3b4ac;color:#c0392b}
+.act.saved{background:var(--accent-soft);border-color:#e6c49b;color:#a6631b}
+.empty{grid-column:1/-1;text-align:center;padding:2.6rem;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== 故事 / 数据 ===== */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+.story img{border-radius:22px;box-shadow:var(--shadow);width:100%;object-fit:cover;aspect-ratio:1/1}
+.story h2{font-size:clamp(1.45rem,2.8vw,2rem);margin-bottom:1rem}
+.story p+p{margin-top:.9rem}
+.story p{color:var(--ink-2);font-size:.98rem}
+.fact-list{margin-top:1.6rem;display:grid;gap:.9rem}
+.fact-list li{display:flex;gap:.8rem;align-items:flex-start;font-size:.94rem;color:var(--ink-2)}
+.fact-list li b{color:var(--brand)}
+.fact-list .tick{
+  width:24px;height:24px;flex:none;border-radius:8px;background:var(--brand-soft);color:var(--brand);
+  display:grid;place-items:center;font-size:.8rem;font-weight:700;margin-top:.15rem;
+}
+
+/* ===== 步骤 ===== */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+.step{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.6rem 1.4rem;position:relative;transition:transform .28s,box-shadow .28s}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.step .num{font-family:Georgia,serif;font-size:2.1rem;color:var(--brand-2);opacity:.5;line-height:1}
+.step h3{font-size:1.02rem;margin:.5rem 0 .45rem}
+.step p{font-size:.9rem;color:var(--muted)}
+
+/* ===== 资讯 ===== */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s}
+.news:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.news img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.news-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.news-date{font-size:.78rem;color:var(--accent);letter-spacing:.06em}
+.news h3{font-size:1.02rem}
+.news p{font-size:.9rem;color:var(--muted);flex:1}
+.comment-toggle{
+  align-self:flex-start;font-size:.85rem;color:var(--brand);font-weight:600;
+  display:inline-flex;align-items:center;gap:.3rem;padding:.35rem .2rem;border-bottom:1px dashed transparent;transition:.22s;
+}
+.comment-toggle:hover{border-bottom-color:var(--brand-2)}
+.comment-box{display:none;margin-top:.8rem;background:var(--bg);border-radius:12px;padding:.9rem 1rem;font-size:.86rem;color:var(--ink-2);border-left:3px solid var(--brand-2)}
+.comment-box.open{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* ===== FAQ ===== */
+.faq{max-width:860px;margin-inline:auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.85rem;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1.05rem 1.3rem;text-align:left;font-weight:600;font-size:.99rem;transition:background .22s;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .arrow{flex:none;width:26px;height:26px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-size:.8rem;transition:transform .3s,background .3s}
+.faq-item.open .arrow{transform:rotate(180deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-item.open .faq-a{max-height:420px}
+.faq-a p{padding:0 1.3rem 1.15rem;color:var(--muted);font-size:.93rem}
+
+/* ===== 行动区 ===== */
+.cta-panel{
+  background:linear-gradient(140deg,var(--brand) 0%,#264c42 55%,#1f3d34 100%);
+  color:#e9f4ef;border-radius:26px;padding:3rem 2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2.4rem;align-items:center;
+  position:relative;overflow:hidden;
+}
+.cta-panel::after{content:"";position:absolute;right:-60px;bottom:-60px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(200,128,47,.45),transparent 65%)}
+.cta-panel h2{color:#fff;font-size:clamp(1.4rem,2.7vw,1.95rem);margin-bottom:.8rem}
+.cta-panel p{font-size:.96rem;color:#c6ddd4}
+.search-area{position:relative;z-index:1}
+.search-row{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.search-row input{
+  flex:1;min-width:180px;padding:.8rem 1.1rem;border-radius:12px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.94rem;
+}
+.search-row input::placeholder{color:#b7d0c7}
+.search-row input:focus{outline:2px solid var(--accent);background:rgba(255,255,255,.2)}
+.search-row .btn{background:var(--accent);color:#fff;white-space:nowrap}
+.search-row .btn:hover{background:#b3722a;transform:translateY(-2px)}
+.search-msg{margin-top:.7rem;font-size:.85rem;color:#f0d8b8;min-height:1.2em}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#1c312b;color:#b9cfc7;padding:3.2rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:2}
+.site-footer a:hover{color:#fff}
+.foot-brand .logo{color:#fff;margin-bottom:.8rem}
+.foot-brand .logo small{color:#93b3a8}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fae a3}
+.foot-bottom span{color:#8faea3}
+
+/* ===== Toast / 回到顶部 ===== */
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);
+  background:var(--ink);color:#fff;padding:.75rem 1.35rem;border-radius:12px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 12px 28px rgba(0,0,0,.28);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:22px;width:48px;height:48px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(47,93,80,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.3s;z-index:70;font-size:1.1rem;
+}
+#toTop.show{opacity:1;visibility:visible;transform:none}
+#toTop:hover{background:#25493f}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .feature-grid,.steps{grid-template-columns:repeat(2,1fr)}
+  .prod-grid,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem;padding:3rem 0 3.4rem}
+  .hero-figure{order:-1}
+  .hero-figure .float-card{left:auto;right:.8rem;bottom:.8rem}
+  .story{grid-template-columns:1fr;gap:2rem}
+  .cta-panel{grid-template-columns:1fr;padding:2.2rem 1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:66px}
+  .nav-toggle{display:grid}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 1.2rem 1rem;gap:.15rem;
+    box-shadow:0 14px 26px rgba(31,61,52,.1);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem .9rem;border-radius:10px}
+  .nav-bar{position:relative}
+  section{padding:3.2rem 0}
+  .feature-grid,.steps,.prod-grid,.news-grid{grid-template-columns:1fr}
+  .hero h1{font-size:1.85rem}
+  .hero-meta{gap:1.2rem}
+  .hero-figure .float-card{position:static;max-width:100%;margin-top:.9rem}
+  .result-hint{margin-left:0;width:100%}
+  .foot-grid{grid-template-columns:1fr;gap:1.5rem}
+  .topbar .wrap{font-size:.78rem}
+}
+@media (max-width:420px){
+  .wrap{width:calc(100% - 1.6rem)}
+  .hero-cta .btn{flex:1 1 100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>大城楠衣橱瓜 · 实木衣橱与楠木收纳家居</span>
+    <span>服务热线：<b>400-186-2026</b> · 大城本地量尺 48 小时上门</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#hero" aria-label="大城楠衣橱瓜首页">
+      <span class="mark" aria-hidden="true">楠</span>
+      <span>大城楠衣橱瓜<small>NAN YICHU GUA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav id="navLinks" class="nav-links" aria-label="主导航">
+      <a href="#feature" class="active">品牌优势</a>
+      <a href="#products">衣橱系列</a>
+      <a href="#story">工艺故事</a>
+      <a href="#process">定制流程</a>
+      <a href="#news">家居资讯</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">预约量尺</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>大城本地实木衣橱品牌 · 2026 年度新品上市</span>
+        <h1>大城<em>楠衣橱瓜</em>，把每一件衣物安放成生活礼仪</h1>
+        <p class="lead">从大城本地选材到上门量尺安装，大城楠衣橱瓜专注实木衣橱、楠木收纳与整墙衣柜定制。我们相信衣橱不是堆放空间，而是一个家庭最私密、也最需要被认真对待的地方。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">免费预约量尺</a>
+          <a class="btn btn-ghost" href="#products">查看衣橱系列</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>12 年</strong><span>实木衣橱经验</span></div>
+          <div><strong>8600+</strong><span>大城家庭选择</span></div>
+          <div><strong>5 年</strong><span>衣柜五金质保</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1558997519-83ea9252edf8?auto=format&fit=crop&w=900&q=70" alt="大城楠衣橱瓜展厅内的实木衣橱，木质柜体搭配开放挂衣区与藤编收纳篮" width="900" height="760" loading="eager">
+        <figcaption class="float-card">
+          <span class="dot" aria-hidden="true">验</span>
+          <span><b>楠木衣柜实景</b><small>杉水纹柜门 · 静音缓冲铰链</small></span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌优势 -->
+  <section id="feature">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Brand Advantages</span>
+        <h2>为什么大城家庭更愿意选择楠衣橱瓜</h2>
+        <p>衣橱是被每天打开三次以上的家具。大城楠衣橱瓜把耐用、好收纳、易打理作为三条底线，用实木结构与可调内胆，回应用户对一整个季节衣物的真实焦虑。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">木</div>
+          <h3>真材实料的楠木柜体</h3>
+          <p>柜体采用烘干处理的实木板材，含水率稳定在大城本地气候区间，减少回南天与供暖季带来的变形与开裂。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">量</div>
+          <h3>一对一定制量尺</h3>
+          <p>设计师上门测量梁柱、踢脚线、门套与空调位置，把异形墙角变成可用的挂衣与叠放空间，不浪费一寸墙面。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">静</div>
+          <h3>静音与缓冲五金</h3>
+          <p>门铰、滑轨与挂衣杆统一采用静音缓冲结构，夜间取衣不打扰家人，推拉门长期使用依旧顺滑。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">养</div>
+          <h3>上门维护与养护</h3>
+          <p>提供季节换装内胆调整、五金复紧与木面养护服务，让楠木衣橱在使用数年后仍然保持沉稳的质感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品系列 -->
+  <section id="products" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Wardrobe Collection</span>
+        <h2>衣橱系列与楠木收纳好物</h2>
+        <p>按空间结构筛选：卧室小户型、主卧整墙、玄关衣帽间，以及日常收纳配件。点击标签即可即时过滤，查看更贴合你家户型的方案。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="衣橱系列筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部系列</button>
+        <button class="chip" data-filter="bedroom" aria-pressed="false">卧室衣橱</button>
+        <button class="chip" data-filter="wall" aria-pressed="false">整墙衣柜</button>
+        <button class="chip" data-filter="walkin" aria-pressed="false">衣帽间</button>
+        <button class="chip" data-filter="accessory" aria-pressed="false">收纳配件</button>
+        <span class="result-hint" id="resultHint">共 6 件方案</span>
+      </div>
+
+      <div class="prod-grid" id="prodGrid">
+        <article class="prod" data-cat="bedroom">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=70" alt="卧室内的楠木推拉门衣橱，柜门为浅木色竖纹，旁边摆放敞口收纳篮" width="800" height="550" loading="lazy">
+            <span class="tag">卧室衣橱</span>
+          </div>
+          <div class="prod-body">
+            <h3>楠木推拉门衣橱 · 静夜</h3>
+            <p>适合 6 至 9 平方米卧室，推拉门不占开门半径，内胆配置长衣区、叠放格与抽屉三件套。</p>
+            <div class="prod-meta"><span class="price">¥ 6,800 起</span><span>量尺定制</span></div>
+            <div class="actions">
+              <button class="act like" data-like="38"><span aria-hidden="true">♡</span><span class="cnt">38</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="wall">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=800&q=70" alt="整墙式楠木衣柜，分区挂衣与开放格结合，右侧设抽拉式收纳抽屉" width="800" height="550" loading="lazy">
+            <span class="tag">整墙衣柜</span>
+          </div>
+          <div class="prod-body">
+            <h3>整墙实木衣柜 · 一室长卷</h3>
+            <p>顶天立地贯通墙面，顶部暗格收纳行李箱与被褥，中段挂衣区高度可按家庭成员身高调整。</p>
+            <div class="prod-meta"><span class="price">¥ 11,200 起</span><span>整墙定制</span></div>
+            <div class="actions">
+              <button class="act like" data-like="52"><span aria-hidden="true">♡</span><span class="cnt">52</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="walkin">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=70" alt="开放式衣帽间内部，楠木挂衣杆上挂着浅色外套，旁边配有鞋格与首饰托盘" width="800" height="550" loading="lazy">
+            <span class="tag">衣帽间</span>
+          </div>
+          <div class="prod-body">
+            <h3>开放式衣帽间系统 · 回廊</h3>
+            <p>围绕两面墙布置挂衣、鞋履与包袋分区，中间留出转身走道，适合主卧套间改造。</p>
+            <div class="prod-meta"><span class="price">¥ 16,500 起</span><span>空间统筹</span></div>
+            <div class="actions">
+              <button class="act like" data-like="27"><span aria-hidden="true">♡</span><span class="cnt">27</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="bedroom">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=70" alt="小户型卧室里的窄幅楠木衣橱，柜体靠墙放置，上方放有收纳箱" width="800" height="550" loading="lazy">
+            <span class="tag">卧室衣橱</span>
+          </div>
+          <div class="prod-body">
+            <h3>小户型窄幅衣橱 · 寸木</h3>
+            <p>针对老房卧室走廊位设计，深度控制在 55 厘米，仍保留平开门的完整挂衣净宽。</p>
+            <div class="prod-meta"><span class="price">¥ 5,400 起</span><span>紧凑户型</span></div>
+            <div class="actions">
+              <button class="act like" data-like="44"><span aria-hidden="true">♡</span><span class="cnt">44</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="accessory">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=70" alt="藤编收纳篮与木质衣架组合，整齐放置在楠木衣柜层板上" width="800" height="550" loading="lazy">
+            <span class="tag">收纳配件</span>
+          </div>
+          <div class="prod-body">
+            <h3>藤编收纳篮与木质衣架组合</h3>
+            <p>透气藤编材质搭配加厚木衣架，减少衣物挤压与肩部变形，适合针织、衬衫与丝质单品。</p>
+            <div class="prod-meta"><span class="price">¥ 320 起</span><span>即买即用</span></div>
+            <div class="actions">
+              <button class="act like" data-like="61"><span aria-hidden="true">♡</span><span class="cnt">61</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="wall">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=800&q=70" alt="玄关走廊一侧的整墙楠木衣橱与换鞋凳，柜门为深木色，搭配暖色灯光" width="800" height="550" loading="lazy">
+            <span class="tag">整墙衣柜</span>
+          </div>
+          <div class="prod-body">
+            <h3>玄关整墙衣橱 · 归家</h3>
+            <p>把换季外套、通勤包袋与雨具集中收纳在入户动线旁，鞋柜与挂衣区一体，出门不再翻找。</p>
+            <div class="prod-meta"><span class="price">¥ 8,900 起</span><span>玄关改造</span></div>
+            <div class="actions">
+              <button class="act like" data-like="33"><span aria-hidden="true">♡</span><span class="cnt">33</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="story">
+    <div class="wrap story">
+      <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=70" alt="木工车间内的实木板材与量尺工具，展现大城楠衣橱瓜的选材与打样过程" width="800" height="800" loading="lazy">
+      <div>
+        <span class="kicker">Our Craft</span>
+        <h2>从一块楠木板开始，做经得起翻找的衣橱</h2>
+        <p>大城楠衣橱瓜创立于大城本地，从一间小木工坊起步。最早的客户是同一条街上的邻居，他们的诉求很朴素：柜子要结实，抽屉不能晃，衣服挂得住，十年后还愿意打开。</p>
+        <p>这份朴素的要求，后来变成我们的标准。我们在设计上更看重衣物的实际取放路径，而不是堆叠花样；在结构上给层板留出足够支撑点，让重衣物与厚外套都能安稳落座；在施工上要求木纹方向与门缝对齐，让衣橱真正融入卧室的色调。</p>
+        <ul class="fact-list">
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>本地衣柜服务</b>：从大城周边回收旧柜体结构做样，反复测试挂衣杆承重，找到更稳定的固定方式。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>楠木养护建议</b>：随柜附送木面养护说明卡，按季节提示通风、除尘与避光，延长使用年限。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>内胆可扩充</b>：家庭结构变化时，可增配衬衫格、裤架或抽拉首饰盘，不必整体更换衣柜。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section id="process" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Custom Process</span>
+        <h2>四步完成一次省心的衣橱定制</h2>
+        <p>大城楠衣橱瓜把复杂的定制拆成清晰的四个环节，每一步都有明确的交付物，避免反复沟通与临时加价。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <span class="num">01</span>
+          <h3>需求沟通</h3>
+          <p>了解家庭人数、衣物类别与使用习惯，确认柜体位置与开门方式，输出初步尺寸建议。</p>
+        </article>
+        <article class="step">
+          <span class="num">02</span>
+          <h3>上门量尺</h3>
+          <p>设计师现场复尺，标注梁柱、插座与门套关系，当天给出可执行分格草图与报价明细。</p>
+        </article>
+        <article class="step">
+          <span class="num">03</span>
+          <h3>选材打样</h3>
+          <p>确认楠木色板与五金型号，提供封边与饰面小样，让家庭成员在家中的灯光下判断颜色。</p>
+        </article>
+        <article class="step">
+          <span class="num">04</span>
+          <h3>安装交付</h3>
+          <p>按约定日期进场组装，安装完成后清理现场并逐门测试，讲解五金调节与日常养护方法。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Home Journal</span>
+        <h2>衣橱收纳与家居生活资讯</h2>
+        <p>关于换季整理、楠木养护与卧室收纳的观察与经验，帮助你把衣橱真正用起来。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=70" alt="整理中的楠木衣柜内部，衬衫按色系排列在木质衣架上，层板叠放整齐针织衫" width="800" height="500" loading="lazy">
+          <div class="news-body">
+            <span class="news-date">2026 / 12 / 03</span>
+            <h3>换季整理时，先量衣服再分格</h3>
+            <p>不少家庭整理衣橱时只盯着柜子，却忽略了衣物的长度结构。把长外套、连衣裙与短上衣分别清点，再决定挂衣区的高度比例，往往比多做几层隔板更有效。</p>
+            <button class="comment-toggle" data-comment>查看整理建议 ▾</button>
+            <div class="comment-box">建议把使用频率最高的 20% 衣物放在腰部到视线的黄金区，行李箱与被褥收纳到顶部暗格。大城楠衣橱瓜的定制内胆支持后期调整层板孔位，换季不必大动干戈。</div>
+          </div>
+        </article>
+
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=70" alt="阳光照进的卧室一角，楠木衣柜表面呈温润木色，地面铺有浅色地毯" width="800" height="500" loading="lazy">
+          <div class="news-body">
+            <span class="news-date">2026 / 11 / 26</span>
+            <h3>回南天与供暖季，楠木衣柜怎么护</h3>
+            <p>南方回南天要防止柜体直接贴外墙，北方供暖季要注意加湿与避光。木制品含水率稳定，才不容易出现门缝变化与饰面干涩。</p>
+            <button class="comment-toggle" data-comment>查看养护要点 ▾</button>
+            <div class="comment-box">建议回南天减少开窗时段，柜内放置干燥盒并保持层板通风；供暖季室内湿度维持在 40% 至 60%，避免柜门长期正对暖气或热风口。</div>
+          </div>
+        </article>
+
+        <article class="news">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=70" alt="衣帽间走道尽头设有落地镜与矮凳，两侧为楠木挂衣区与抽屉柜" width="800" height="500" loading="lazy">
+          <div class="news-body">
+            <span class="news-date">2026 / 11 / 18</span>
+            <h3>衣帽间不是越大越好，动线才是关键</h3>
+            <p>双排柜体贴得太近会让走道失去转身余地。留出 70 厘米以上通行宽度，把抽屉放在靠内侧的位置，取放体验会明显提升。</p>
+            <button class="comment-toggle" data-comment>查看动线建议 ▾</button>
+            <div class="comment-box">常见错误是把鞋格布置在最深处。大城楠衣橱瓜更推荐把常穿的鞋履放在入口侧，包袋与配饰放在视线齐平的高度，减少弯腰翻找。</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <span class="kicker">FAQ</span>
+        <h2>关于大城楠衣橱瓜的常见问题</h2>
+        <p>把定制前最常被问到的问题集中说明，减少沟通成本，也方便你提前规划预算与工期。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">定制一套楠木衣橱大约需要多长时间？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>通常从确认方案到安装完成需要 18 至 26 天。量尺与选材阶段约 3 至 5 天，工厂制作与木面处理约 12 至 16 天，安装与现场调试 1 至 2 天。若遇雨季或特殊五金定制，工期会相应顺延，我们会提前告知。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">大城楠衣橱瓜支持旧衣橱拆除吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>支持。可在量尺时一并登记旧柜体拆除需求，由安装师傅在进场当天完成拆运，并把可回收的板材与五金分类处理。拆除前建议清空柜内物品，贵重物件请提前自行保管。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">楠木衣橱会不会有异味，多久可以放衣服？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>大城楠衣橱瓜的柜体均完成干燥与饰面处理，安装后保持通风三天左右即可正常使用。初期可能有淡淡木香，属于木材本身气味，并非刺激性气味；若感受明显，可增加通风时间并使用活性炭辅助吸附。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">衣橱内部格局后期还能调整吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以。柜体侧板预置调节孔位，层板与挂衣杆可在一定范围内上下移动。若家庭人数或衣物结构发生较大变化，可增配抽屉、裤架或首饰盘等内胆，不需整体重做。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">质保范围包含哪些内容？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>柜体结构提供长期质保，铰链、滑轨等五金件提供 5 年质保。因日常使用造成的轻微木面磨损可预约上门养护；人为外力损坏与潮湿浸泡等非正常使用情况，按实际维修成本计费。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA + 搜索 -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2>预约大城楠衣橱瓜量尺，先看方案再决定</h2>
+          <p>留下你的户型信息或用关键词搜索合适方案。大城本地设计师会在 48 小时内联系，免费提供分格建议与预算区间，不强制下单。</p>
+        </div>
+        <div class="search-area">
+          <label for="keyword" style="font-size:.88rem;color:#cfe4dc">搜索衣橱方案，例如：整墙、衣帽间、收纳配件</label>
+          <div class="search-row">
+            <input id="keyword" type="search" placeholder="输入关键词，如 整墙" autocomplete="off">
+            <button class="btn" id="searchBtn" type="button">筛选方案</button>
+          </div>
+          <p class="search-msg" id="searchMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="mark" aria-hidden="true">楠</span><span>大城楠衣橱瓜<small>NAN YICHU GUA</small></span></div>
+        <p>大城楠衣橱瓜，专注实木衣橱、楠木收纳与整墙衣柜定制。以本地服务与耐用结构，让每一个家庭都有从容安放的衣物空间。</p>
+      </div>
+      <div>
+        <h3>产品系列</h3>
+        <ul>
+          <li><a href="#products">卧室衣橱</a></li>
+          <li><a href="#products">整墙衣柜</a></li>
+          <li><a href="#products">衣帽间系统</a></li>
+          <li><a href="#products">藤编收纳配件</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#process">定制流程</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#story">楠木养护</a></li>
+          <li><a href="#contact">预约量尺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>服务热线：400-186-2026</li>
+          <li>展厅地址：大城楠木家居体验馆 2 楼</li>
+          <li>营业时间：09:00 – 19:00</li>
+          <li>邮箱：service@dacheng-nanyichu.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 大城楠衣橱瓜 版权所有 · 实木衣橱定制与楠木收纳家居</span>
+      <span>关键词：大城楠衣橱瓜 · 楠木衣柜 · 大城家居收纳</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"HomeGoodsStore",
+  "name":"大城楠衣橱瓜",
+  "description":"大城楠衣橱瓜专注实木衣橱、楠木收纳与整墙衣柜定制，提供本地量尺、安装与售后养护服务。",
+  "telephone":"400-186-2026",
+  "email":"service@dacheng-nanyichu.com",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"楠木家居体验馆 2 楼",
+    "addressLocality":"大城",
+    "addressCountry":"CN"
+  },
+  "openingHours":"Mo-Su 09:00-19:00",
+  "brand":{"@type":"Brand","name":"大城楠衣橱瓜"},
+  "url":"https://www.dacheng-nanyichu.com/"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2100);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.matches('a')){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navAnchors = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  var sections = navAnchors.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* 标签筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#prodGrid .prod'));
+  var hint = document.getElementById('resultHint');
+  var emptyBox = document.createElement('div');
+  emptyBox.className = 'empty';
+  emptyBox.textContent = '没有找到匹配的衣橱方案，换个关键词试试。';
+
+  function applyFilter(cat, kw){
+    var shown = 0;
+    cards.forEach(function(c){
+      var title = c.querySelector('h3').textContent.toLowerCase();
+      var desc = c.querySelector('p').textContent.toLowerCase();
+      var tag = c.querySelector('.tag').textContent.toLowerCase();
+      var matchCat = (cat === 'all' || c.dataset.cat === cat);
+      var q = (kw || '').trim().toLowerCase();
+      var matchKw = !q || title.indexOf(q) > -1 || desc.indexOf(q) > -1 || tag.indexOf(q) > -1;
+      var show = matchCat && matchKw;
+      c.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    hint.textContent = '共 ' + shown + ' 件方案';
+    if(shown === 0){
+      if(!document.getElementById('prodGrid').contains(emptyBox)){
+        document.getElementById('prodGrid').appendChild(emptyBox);
+      }
+    } else if(document.getElementById('prodGrid').contains(emptyBox)){
+      emptyBox.remove();
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.dataset.filter, '');
+      document.getElementById('keyword').value = '';
+      document.getElementById('searchMsg').textContent = '';
+    });
+  });
+
+  /* 搜索框真实过滤 */
+  var kwInput = document.getElementById('keyword');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchMsg = document.getElementById('searchMsg');
+
+  function doSearch(){
+    var q = kwInput.value.trim();
+    chips.forEach(function(c){
+      c.setAttribute('aria-pressed', c.dataset.filter === 'all' ? 'true' : 'false');
+    });
+    applyFilter('all', q);
+    if(q){
+      searchMsg.textContent = '已按「' + q + '」筛选衣橱方案。';
+      toast('已筛选：' + q);
+      document.getElementById('products').scrollIntoView({behavior:'smooth'});
+    } else {
+      searchMsg.textContent = '请输入关键词，例如：整墙、衣帽间、收纳配件。';
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  kwInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 & 收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var cnt = likeBtn.querySelector('.cnt');
+      var liked = likeBtn.classList.toggle('liked');
+      var base = parseInt(likeBtn.dataset.like, 10);
+      var n = parseInt(cnt.textContent, 10);
+      cnt.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      likeBtn.querySelector('span:first-child').textContent = liked ? '♥' : '♡';
+      toast(liked ? '已喜欢这个衣橱方案' : '已取消喜欢');
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏到我的衣橱清单' : '已取消收藏');
+    }
+    /* FAQ 展开 */
+    var fq = e.target.closest('.faq-q');
+    if(fq){
+      var item = fq.parentElement;
+      var open = item.classList.toggle('open');
+      fq.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    /* 评论展开 */
+    var ct = e.target.closest('.comment-toggle');
+    if(ct){
+      var box = ct.nextElementSibling;
+      var isOpen = box.classList.toggle('open');
+      ct.textContent = isOpen ? '收起建议 ▴' : '查看建议 ▾';
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
